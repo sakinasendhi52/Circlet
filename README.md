@@ -16,7 +16,7 @@
 <p>Develop a program that prints the given left half triangle pattern using a nested for loop.</p>
 <h3>Output : </h3>
 
-![Left Half Triangle Pattern Output](https://github.com/sakinasendhi52/Circlet/blob/main/leftcls-half-triangle-img.png?raw=true)
+![Left Half Triangle Pattern Output](https://github.com/sakinasendhi52/Circlet/blob/main/left-half-triangle-img.png?raw=true)
 
 <h3>4. Inverted Left Half Triangle Pattern</h3>
 <p>Develop a program that prints the given inverted left half triangle pattern using a nested for loop.</p>
